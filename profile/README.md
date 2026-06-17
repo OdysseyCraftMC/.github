@@ -18,8 +18,8 @@ Le serveur repose sur une idée centrale :
 ## 🔗 Liens officiels
 
 [![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.gg/BwQVxUaBXU)
-[![Site](https://img.shields.io/badge/Site%20Web-OdysseyCraft-0ea5e9?style=for-the-badge\&logo=firefox\&logoColor=white)](https://odysseycraft.fr)
-[![Wiki](https://img.shields.io/badge/Documentation-Wiki-22c55e?style=for-the-badge\&logo=gitbook\&logoColor=white)](https://odysseycraft.fr/wiki)
+[![Site](https://img.shields.io/badge/Site%20Web-OdysseyCraft-0ea5e9?style=for-the-badge\&logo=firefox\&logoColor=white)](https://odysseycraft.eu)
+[![Wiki](https://img.shields.io/badge/Documentation-Wiki-22c55e?style=for-the-badge\&logo=gitbook\&logoColor=white)](https://github.com/OdysseyCraftMC/docs)
 
 ---
 
